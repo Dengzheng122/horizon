@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Horizon AI 新闻雷达</title>
+<style>
+  body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; margin: 0; background: #0b1220; color: #e6edf3; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; }
+  h1 { font-size: 30px; margin: 0 0 8px; }
+  .sub { color: #8b98a9; margin-bottom: 28px; line-height: 1.7; }
+  .card { background: #111a2e; border: 1px solid #22304d; border-radius: 12px; padding: 20px 22px; margin-bottom: 16px; }
+  .card h2 { font-size: 17px; margin: 0 0 10px; }
+  .card p, .card li { color: #c4cedd; line-height: 1.8; font-size: 15px; }
+  .card ul { margin: 6px 0 0; padding-left: 20px; }
+  a { color: #58a6ff; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .btn { display: inline-block; margin: 6px 10px 0 0; padding: 9px 18px; border-radius: 8px; background: #1f6feb; color: #fff; }
+  .btn.ghost { background: transparent; border: 1px solid #35507e; color: #c4cedd; }
+  .note { color: #8b98a9; font-size: 13px; line-height: 1.7; margin-top: 24px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>📡 Horizon AI 新闻雷达</h1>
+  <p class="sub">聚合 X / Telegram / Reddit / GitHub / Hacker News / RSS 等多源信息，AI 评分去重，每天自动生成中英双语简报，可推送到 webhook、邮件、飞书。</p>
+
+  <div class="card">
+    <h2>它能做什么</h2>
+    <ul>
+      <li>多源抓取：社交平台、代码托管、新闻站、RSS 订阅统一汇入</li>
+      <li>AI 打分与去重：按相关性和热度筛选，重复内容自动合并</li>
+      <li>每日简报：自动生成中英双语日报，定时推送</li>
+      <li>自托管运行：Python 项目，靠定时任务跑，数据在自己手里</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>说明</h2>
+    <p>Horizon 是后端定时任务型项目，没有网页界面，这个页面是它的项目主页镜像。源码和使用说明在仓库里：</p>
+    <a class="btn" href="https://github.com/Dengzheng122/horizon/blob/main/README_zh.md">中文说明（本仓库）</a>
+    <a class="btn ghost" href="https://github.com/Thysrael/Horizon">原作者仓库</a>
+  </div>
+
+  <p class="note">部署说明：本页由演示站管道生成，仓库内容为 Thysrael/Horizon 的镜像副本，仅供查看演示；实际运行需按 README 在服务器上配置数据源与 API Key 后以定时任务方式执行。</p>
+</div>
+</body>
+</html>
